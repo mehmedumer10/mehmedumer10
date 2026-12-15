@@ -9,7 +9,7 @@
   <a href="mailto:mehmedumer10@gmail.com"><img src="https://img.shields.io/badge/Email-mehmedumer10%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm a machine learning engineer and full-stack developer in Multan, Pakistan. For about four years I have built AI and ML systems for clients and research teams, and in 2023 I founded [Neurals Solutions](https://neuralssolutions.com), an AI-first software house.
+I'm a machine learning engineer and full-stack developer in Multan, Pakistan. Over about four years I have built more than 100 AI and ML projects for clients and research teams, and in 2023 I founded [Neurals Solutions](https://neuralssolutions.com), an AI-first software house.
 
 My work usually covers the whole path: clean the data, train and test the model properly, say plainly where it falls short, then put it behind an app people can use.
 
