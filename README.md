@@ -1,36 +1,45 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Muhammad Umer Khan, machine learning engineer and full-stack developer" width="100%">
+  <img src="assets/header.png" alt="Muhammad Umer Khan, ML engineer, data scientist and full-stack developer" width="100%">
 </p>
 
-I'm a machine learning engineer and full-stack developer based in Multan, Pakistan. For more than three years I have built AI and ML systems for clients and research teams, and I run [Neurals Solutions](https://neuralssolutions.com), a software house that builds data science, web, mobile and desktop products.
+<p align="center">
+  <a href="https://neuralssolutions.com"><img src="https://img.shields.io/badge/Neurals_Solutions-website-19C37D?style=flat-square" alt="Neurals Solutions"></a>
+  <a href="https://www.kaggle.com/mehmedumer0028"><img src="https://img.shields.io/badge/Kaggle-mehmedumer0028-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://www.linkedin.com/in/muhammad-umer-khan-58b000265"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Umer_Khan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mehmedumer10@gmail.com"><img src="https://img.shields.io/badge/Email-mehmedumer10%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-My work usually covers the whole path: clean the data, train and test the model properly, then put it behind an app that people can use.
+I'm a machine learning engineer and full-stack developer in Multan, Pakistan. For about four years I have built AI and ML systems for clients and research teams, and in 2023 I founded [Neurals Solutions](https://neuralssolutions.com), an AI-first software house.
+
+My work usually covers the whole path: clean the data, train and test the model properly, say plainly where it falls short, then put it behind an app people can use.
+
+## Featured projects
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/cropcare-ai"><img src="https://raw.githubusercontent.com/mehmedumer10/cropcare-ai/main/docs/images/banner.jpg" alt="CropCare AI" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/cropcare-ai">CropCare AI</a></b><br><sub>Leaf-photo disease diagnosis, 33 classes, Android app · 96.1% test accuracy</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/agentic-rockburst-assessment"><img src="https://raw.githubusercontent.com/mehmedumer10/agentic-rockburst-assessment/main/docs/images/banner.jpg" alt="Agentic rockburst assessment" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/agentic-rockburst-assessment">Agentic rockburst assessment</a></b><br><sub>Multi-agent risk grading that checks itself and abstains · QWK 0.689</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/dark-pattern-detector"><img src="https://raw.githubusercontent.com/mehmedumer10/dark-pattern-detector/main/docs/images/banner.jpg" alt="Dark-pattern detector" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/dark-pattern-detector">Dark-pattern detector</a></b><br><sub>ViT + RoBERTa with a Chrome extension that flags manipulative UI</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/freeze-thaw-sandstone-strength"><img src="https://raw.githubusercontent.com/mehmedumer10/freeze-thaw-sandstone-strength/main/docs/images/banner.jpg" alt="Freeze-thaw sandstone strength" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/freeze-thaw-sandstone-strength">Freeze-thaw sandstone strength</a></b><br><sub>Stacked models with calibrated conformal intervals · R² 0.991</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/brain-tumour-mri-classification"><img src="https://raw.githubusercontent.com/mehmedumer10/brain-tumour-mri-classification/main/docs/images/banner.jpg" alt="Brain tumour MRI classification" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/brain-tumour-mri-classification">Brain tumour MRI classification</a></b><br><sub>Hybrid VGG + ViT on four classes · 98.6% validation accuracy</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/rockburst-app"><img src="https://raw.githubusercontent.com/mehmedumer10/rockburst-app/main/docs/images/banner.jpg" alt="RockburstAI web app" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/rockburst-app">RockburstAI web app</a></b><br><sub>React + Flask on AWS Lambda + Firebase · test R² 0.985</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/network-traffic-analyser"><img src="https://raw.githubusercontent.com/mehmedumer10/network-traffic-analyser/main/docs/images/banner.jpg" alt="Network traffic analyser" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/network-traffic-analyser">Network traffic analyser</a></b><br><sub>Wireshark capture in, per-flow attack verdicts out · LightGBM</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/palmprint-authentication"><img src="https://raw.githubusercontent.com/mehmedumer10/palmprint-authentication/main/docs/images/banner.jpg" alt="Palmprint authentication" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/palmprint-authentication">Palmprint authentication</a></b><br><sub>Phone-photo biometrics with a CNN ensemble · 99.6% on 41 people</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/eye-disease-screening"><img src="https://raw.githubusercontent.com/mehmedumer10/eye-disease-screening/main/docs/images/banner.jpg" alt="Eye disease screening" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/eye-disease-screening">Eye disease screening</a></b><br><sub>Retinal photo to four-class probabilities in a Flask app</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/customer-support-intent-detection"><img src="https://raw.githubusercontent.com/mehmedumer10/customer-support-intent-detection/main/docs/images/banner.jpg" alt="Customer support intent detection" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/customer-support-intent-detection">Customer support intent detection</a></b><br><sub>27-intent message routing · 98% test accuracy</sub></td></tr>
+</table>
+
+## More projects
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Syn-Attack-Detection-in-SDN"><img src="https://raw.githubusercontent.com/mehmedumer10/Syn-Attack-Detection-in-SDN/main/docs/images/banner.jpg" alt="SYN attack detection in SDN" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Syn-Attack-Detection-in-SDN">SYN attack detection in SDN</a></b> · <sub>Attention TCN + stacking, 99.7% accuracy</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Phishing-Website-detection-Using-Deep-Learning"><img src="https://raw.githubusercontent.com/mehmedumer10/Phishing-Website-detection-Using-Deep-Learning/main/docs/images/banner.jpg" alt="Phishing website detection" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Phishing-Website-detection-Using-Deep-Learning">Phishing website detection</a></b> · <sub>CNN vs LSTM, F1 0.96</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/ADHD-Prediction-Project"><img src="https://raw.githubusercontent.com/mehmedumer10/ADHD-Prediction-Project/main/docs/images/banner.jpg" alt="ADHD classification from EEG" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/ADHD-Prediction-Project">ADHD classification from EEG</a></b> · <sub>Ten models compared, ROC-AUC 0.86</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/RainRainfall_Precipitation_Map-Using-ML"><img src="https://raw.githubusercontent.com/mehmedumer10/RainRainfall_Precipitation_Map-Using-ML/main/docs/images/banner.jpg" alt="Global rainfall maps" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/RainRainfall_Precipitation_Map-Using-ML">Global rainfall maps</a></b> · <sub>NASA GPM IMERG satellite data</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Container-Damage-Detection-using-Yolov8"><img src="https://raw.githubusercontent.com/mehmedumer10/Container-Damage-Detection-using-Yolov8/main/docs/images/banner.jpg" alt="Container damage detection" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Container-Damage-Detection-using-Yolov8">Container damage detection</a></b> · <sub>YOLOv8 object detection</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Facial-expression-recognition"><img src="https://raw.githubusercontent.com/mehmedumer10/Facial-expression-recognition/main/docs/images/banner.jpg" alt="Facial expression recognition" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Facial-expression-recognition">Facial expression recognition</a></b> · <sub>CNN with a live webcam demo</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Plant-Pathology"><img src="https://raw.githubusercontent.com/mehmedumer10/Plant-Pathology/main/docs/images/banner.jpg" alt="Plant pathology" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Plant-Pathology">Plant pathology</a></b> · <sub>Multi-disease apple leaves</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Pancrease_Detection_Using_Deep-Learning"><img src="https://raw.githubusercontent.com/mehmedumer10/Pancrease_Detection_Using_Deep-Learning/main/docs/images/banner.jpg" alt="Pancreas CT identification" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Pancrease_Detection_Using_Deep-Learning">Pancreas CT identification</a></b> · <sub>DICOM / NIfTI pipeline</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Labour_Productivity-hr-unit-_Prediction"><img src="https://raw.githubusercontent.com/mehmedumer10/Labour_Productivity-hr-unit-_Prediction/main/docs/images/banner.jpg" alt="Labour productivity prediction" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Labour_Productivity-hr-unit-_Prediction">Labour productivity prediction</a></b> · <sub>ACO-optimised neural network</sub></td><td width="50%" valign="top"><a href="https://github.com/mehmedumer10/Car_Price_Prediction"><img src="https://raw.githubusercontent.com/mehmedumer10/Car_Price_Prediction/main/docs/images/banner.jpg" alt="Car price prediction" width="100%"></a><br><b><a href="https://github.com/mehmedumer10/Car_Price_Prediction">Car price prediction</a></b> · <sub>Regression with an overfitting analysis</sub></td></tr>
+</table>
 
 ## What I work on
 
 - **Applied machine learning.** Classification, regression and forecasting on tabular, image and text data, with honest validation and uncertainty estimates.
 - **Deep learning.** Computer vision and NLP with CNNs, vision transformers and transformer language models.
-- **ML for rock and geotechnical engineering.** Rockburst risk, rock strength and soil behaviour from laboratory data.
+- **ML for rock and geotechnical engineering.** Rockburst risk, rock strength, soil behaviour and CO₂ storage from laboratory and well data.
 - **Security analytics.** Intrusion, DDoS and phishing detection.
-- **Shipping it.** Flask and React apps, Firebase, AWS Lambda, Android, and browser extensions.
-
-## Selected projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Agentic rockburst assessment](https://github.com/mehmedumer10/agentic-rockburst-assessment) | A multi-agent pipeline that grades rockburst risk and reports its own confidence, packaged with tests and a CLI | Python, scikit-learn, CatBoost |
-| [Dark-pattern detector](https://github.com/mehmedumer10/dark-pattern-detector) | A vision and language model that flags manipulative interface design, with a Chrome extension that highlights it on live pages | PyTorch, ViT, RoBERTa, Flask, JavaScript |
-| [Network traffic analyser](https://github.com/mehmedumer10/network-traffic-analyser) | A web app that turns a Wireshark capture into flows and labels each one benign or malicious | Flask, LightGBM |
-| [Freeze-thaw sandstone strength](https://github.com/mehmedumer10/freeze-thaw-sandstone-strength) | A research pipeline that predicts dynamic rock strength with calibrated prediction intervals | scikit-learn, Optuna, NGBoost, SHAP |
-| [CropCare AI](https://github.com/mehmedumer10/cropcare-ai) | Crop-disease diagnosis from a leaf photo across 33 classes, served to an Android app | TensorFlow, Flask, Android, Firebase |
-| [Brain tumour MRI classification](https://github.com/mehmedumer10/brain-tumour-mri-classification) | Hybrid VGG and vision-transformer models for four-class MRI classification | PyTorch |
-| [Palmprint authentication](https://github.com/mehmedumer10/palmprint-authentication) | Person identification from phone photos of the palm | TensorFlow, OpenCV |
-| [Eye disease screening](https://github.com/mehmedumer10/eye-disease-screening) | A CNN and web app that screens retinal photographs for three eye diseases | TensorFlow, Flask |
-| [Customer support intent detection](https://github.com/mehmedumer10/customer-support-intent-detection) | Routes customer messages to one of 27 intents | TensorFlow, Keras |
-
-Each repository has a README with the method, the measured results and the limits of the work.
-
-More: [RockburstAI web app](https://github.com/mehmedumer10/rockburst-app) · [ADHD prediction from EEG](https://github.com/mehmedumer10/ADHD-Prediction-Project) · [Phishing website detection](https://github.com/mehmedumer10/Phishing-Website-detection-Using-Deep-Learning) · [SYN attack detection in SDN](https://github.com/mehmedumer10/Syn-Attack-Detection-in-SDN)
+- **Shipping it.** Flask and React apps, Firebase, AWS Lambda, Android and browser extensions.
 
 ## Tools
 
@@ -38,13 +47,10 @@ More: [RockburstAI web app](https://github.com/mehmedumer10/rockburst-app) · [A
 | --- | --- |
 | Languages | Python, JavaScript, Java, SQL |
 | Machine learning | scikit-learn, XGBoost, LightGBM, CatBoost, Optuna, SHAP |
-| Deep learning | PyTorch, TensorFlow / Keras, Hugging Face Transformers, OpenCV |
+| Deep learning | PyTorch, TensorFlow / Keras, Hugging Face Transformers, OpenCV, YOLOv8 |
 | Web and apps | React, Flask, Firebase, Android, Chrome extensions |
-| Deployment | AWS Lambda, Docker, Git |
+| Deployment | AWS Lambda, S3, CloudFront, Docker, Git |
 
 ## Work with me
 
-I take on machine learning, data science and full-stack projects through Neurals Solutions.
-
-- Website and case studies: [neuralssolutions.com](https://neuralssolutions.com)
-- GitHub: open an issue on any repository, or follow this profile for new work
+I take on machine learning, data science and full-stack projects through [Neurals Solutions](https://neuralssolutions.com). Email [mehmedumer10@gmail.com](mailto:mehmedumer10@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/muhammad-umer-khan-58b000265).
